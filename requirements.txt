@@ -1,0 +1,5 @@
+numpy
+opencv-python
+mss
+pyautogui
+# Install a compatible LeRobot checkout with SO-101 and RobotKinematics support separately.
